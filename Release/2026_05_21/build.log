@@ -1,0 +1,32 @@
+[17:48:32] [STAGE] Start build project
+[17:48:32] [BUILD] Start build
+[17:48:32] [BUILD] Build finished
+[17:48:32] [BUILD] Wait 10 seconds for HEX/MAP
+[17:48:42] [STAGE] Locate HEX/MAP files
+[17:48:42] [HEX] C:/Users/Jacob/Music/19-X90/20260521_1747_X90_V100A_STD__pid在滿電情況下調整目標轉速_Jacob_Release\Output\PTA-X90_M051_0f5e.hex
+[17:48:42] [MAP] C:/Users/Jacob/Music/19-X90/20260521_1747_X90_V100A_STD__pid在滿電情況下調整目標轉速_Jacob_Release\Output\PTA-X90_M051_0f5e.map
+[17:48:42] [STAGE] Read version header
+[17:48:42] [VERSION] X90 V100A
+[17:48:42] [STAGE] Rename HEX and calculate checksum
+[17:48:42] [CHECKSUM] AE81
+[17:48:42] [RELEASE] 20260521_1748_X90_V100A_STD_AE81_pid在滿電情況下調整目標轉速.hex
+[17:48:42] [STAGE] Analyze HEX/MAP usage
+[17:48:42] [MAP] Flash Used = 16664
+[17:48:42] [MAP] SRAM Used  = 1600
+[17:48:42] [MCU] Parse memory from uvprojx
+[17:48:42] [MCU] MCU        = (Generic) M051 Series
+[17:48:42] [MCU] Flash size = 65536
+[17:48:42] [MCU] SRAM size  = 4096
+[17:48:42] [MCU] MCU = (Generic) M051 Series
+[17:48:42] [FLASH] Used 16664/65536 (25.43%) Free 48872
+[17:48:42] [SRAM] Used 1600/4096 (39.06%) Free 2496
+[17:48:42] [STAGE] Generate release template
+[17:48:42] [RELEASE] Generate simple release info
+[17:48:42] [RELEASE] Simple release info saved : C:/Users/Jacob/Music/19-X90/20260521_1747_X90_V100A_STD__pid在滿電情況下調整目標轉速_Jacob_Release\Release\2026_05_21\release_info.txt
+[17:48:42] [STAGE] Open release note editor
+[17:48:42] [RELEASE] Open Editor
+[17:49:15] [RELEASE] Releasenote saved
+[17:49:15] [STAGE] Editor closed
+[17:49:15] [STAGE] Start firmware flashing
+[17:49:15] [FLASH] Start
+[17:49:17] [STAGE] Flash process finished

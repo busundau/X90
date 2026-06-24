@@ -1,0 +1,267 @@
+
+---------------------------------
+Product Model : X90
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-05-21
+    Checksum : AE81
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 16664 / 65536
+    Flash Free : 48872
+    Flash Usage : 25.43 %
+    
+    SRAM Used : 1600 / 4096
+    SRAM Free : 2496
+    SRAM Usage : 39.06 %
+    
+    Binary Size : 16664 bytes
+    
+    Build Time : 2026-05-21 17:48
+    HEX File : 20260521_1748_X90_V100A_STD_AE81_pid在滿電情況下調整目標轉速.hex
+    
+    Release Summary
+    - pid在滿電情況下調整目標轉速
+    
+    Change Log
+    001 pid在滿電情況下調整目標轉速
+
+---------------------------------
+Product Model : X90
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-05-22
+    Checksum : AE7D
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 16664 / 65536
+    Flash Free : 48872
+    Flash Usage : 25.43 %
+    
+    SRAM Used : 1600 / 4096
+    SRAM Free : 2496
+    SRAM Usage : 39.06 %
+    
+    Binary Size : 16664 bytes
+    
+    Build Time : 2026-05-22 08:49
+    HEX File : 20260522_0849_X90_V100A_STD_AE7D_pid在滿電情況下調整目標轉速.hex
+    
+    Release Summary
+    - pid在滿電情況下調整目標轉速
+    
+    Change Log
+    001 pid在滿電情況下調整目標轉速
+
+---------------------------------
+Product Model : X90
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-05-22
+    Checksum : 00E8
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 16140 / 65536
+    Flash Free : 49396
+    Flash Usage : 24.63 %
+    
+    SRAM Used : 1600 / 4096
+    SRAM Free : 2496
+    SRAM Usage : 39.06 %
+    
+    Binary Size : 16140 bytes
+    
+    Build Time : 2026-05-22 08:53
+    HEX File : 20260522_0853_X90_V100A_STD_00E8_關掉測試log.hex
+    
+    Release Summary
+    - 關掉測試log
+    
+    Change Log
+    001 關掉測試log
+
+---------------------------------
+Product Model : X90
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-05-22
+    Checksum : FEF5
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 16128 / 65536
+    Flash Free : 49408
+    Flash Usage : 24.61 %
+    
+    SRAM Used : 1600 / 4096
+    SRAM Free : 2496
+    SRAM Usage : 39.06 %
+    
+    Binary Size : 16128 bytes
+    
+    Build Time : 2026-05-22 09:30
+    HEX File : 20260522_0930_X90_V100A_STD_FEF5_修正低速目標轉速.hex
+    
+    Release Summary
+    - 修正低速目標轉速
+    
+    Change Log
+    001 修正低速目標轉速
+
+---------------------------------
+Product Model : X90
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-05-22
+    Checksum : 0124
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 16140 / 65536
+    Flash Free : 49396
+    Flash Usage : 24.63 %
+    
+    SRAM Used : 1600 / 4096
+    SRAM Free : 2496
+    SRAM Usage : 39.06 %
+    
+    Binary Size : 16140 bytes
+    
+    Build Time : 2026-05-22 09:52
+    HEX File : 20260522_0952_X90_V100A_STD_0124_修正低速目標轉速.hex
+    
+    Release Summary
+    - 修正低速目標轉速v2
+    
+    Change Log
+    001 修正低速目標轉速v2
+
+---------------------------------
+Product Model : X90
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-05-22
+    Checksum : 2932
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 16260 / 65536
+    Flash Free : 49276
+    Flash Usage : 24.81 %
+    
+    SRAM Used : 1648 / 4096
+    SRAM Free : 2448
+    SRAM Usage : 40.23 %
+    
+    Binary Size : 16260 bytes
+    
+    Build Time : 2026-05-22 14:26
+    HEX File : 20260522_1426_X90_V100A_STD_2932_修正pid演算法.hex
+    
+    Release Summary
+    - 修正pid演算法
+    
+    Change Log
+    001 修正pid演算法
+
+---------------------------------
+Product Model : X90
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-05-22
+    Checksum : 291A
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 16260 / 65536
+    Flash Free : 49276
+    Flash Usage : 24.81 %
+    
+    SRAM Used : 1648 / 4096
+    SRAM Free : 2448
+    SRAM Usage : 40.23 %
+    
+    Binary Size : 16260 bytes
+    
+    Build Time : 2026-05-22 14:37
+    HEX File : 20260522_1437_X90_V100A_STD_291A_修正pid演算法.hex
+    
+    Release Summary
+    - 修正pid公式
+    
+    Change Log
+    001 修正pid公式
+
+---------------------------------
+Product Model : X90
+    Firmware Version : V100A
+    Project Spec : STD
+    
+    Release Date : 2026-05-25
+    Checksum : A5AB
+    
+    MCU : (Generic) M051 Series
+    
+    Flash Used : 15808 / 65536
+    Flash Free : 49728
+    Flash Usage : 24.12 %
+    
+    SRAM Used : 1464 / 4096
+    SRAM Free : 2632
+    SRAM Usage : 35.74 %
+    
+    Binary Size : 15808 bytes
+    
+    Build Time : 2026-05-25 10:26
+    HEX File : 20260525_1026_X90_V100A_STD_A5AB_去除贅code.hex
+    
+    Release Summary
+    - 去除贅code
+    
+    Change Log
+    001 去除贅code
+
+---------------------------------
+Product Model : X90
+Firmware Version : V100A
+Project Spec : STD
+
+Release Date : 2026-06-24
+Checksum : A643
+
+MCU : (Generic) M051 Series
+
+Flash Used : 15812 / 65536
+Flash Free : 49724
+Flash Usage : 24.13 %
+
+SRAM Used : 1464 / 4096
+SRAM Free : 2632
+SRAM Usage : 35.74 %
+
+Binary Size : 15812 bytes
+
+Build Time : 2026-06-24 10:03
+HEX File : 20260624_1003_X90_V100A_STD_A643_導入log系統.hex
+
+Project Folder :
+C:/Users/Jacob/Music/1_備份完2顆/19-X90\20260624_1003_X90_V100A_STD_A643_導入log系統
+
+Release HEX Path :
+C:/Users/Jacob/Music/1_備份完2顆/19-X90\20260624_1003_X90_V100A_STD_A643_導入log系統\Release\2026_06_24\20260624_1003_X90_V100A_STD_A643_導入log系統.hex
+
+Release Summary
+- 導入log系統
+
+Change Log
+001 導入log系統

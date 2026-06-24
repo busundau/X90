@@ -1,0 +1,10 @@
+---------------------------------
+Product Model : X90
+Firmware Version : V100A
+Release Date : 2026-05-25
+Checksum : A5AB
+MCU : (Generic) M051 Series
+HEX File : 20260525_1026_X90_V100A_STD_A5AB_修正pid演算法.hex
+
+Change Log
+001 修正pid演算法

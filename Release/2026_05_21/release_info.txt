@@ -1,0 +1,10 @@
+---------------------------------
+Product Model : X90
+Firmware Version : V100A
+Release Date : 2026-05-21
+Checksum : AE81
+MCU : (Generic) M051 Series
+HEX File : 20260521_1748_X90_V100A_STD_AE81_pid在滿電情況下調整目標轉速.hex
+
+Change Log
+001 pid在滿電情況下調整目標轉速

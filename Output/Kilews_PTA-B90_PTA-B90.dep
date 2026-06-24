@@ -1,0 +1,457 @@
+Dependencies for Project 'Kilews_PTA-B90', Target 'PTA-B90': (DO NOT MODIFY !)
+CompilerVersion: 5060750::V5.06 update 6 (build 750)::.\ARMCC
+F (.\CMSIS\system_M051Series.c)(0x670DD444)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\system_m051series.o --omf_browse .\output\system_m051series.crf --depend .\output\system_m051series.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+F (.\CMSIS\startup_M051Series.s)(0x670DD444)(--cpu Cortex-M0 -g --16 --apcs=interwork --pd "__MICROLIB SETA 1"-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC--pd "__UVISION_VERSION SETA 543"--list .\output\startup_m051series.lst --xref -o .\output\startup_m051series.o --depend .\output\startup_m051series.d)
+F (.\Library\retarget.c)(0x670DD444)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\retarget.o --omf_browse .\output\retarget.crf --depend .\output\retarget.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+F (.\Library\gpio.c)(0x670DD444)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\gpio.o --omf_browse .\output\gpio.crf --depend .\output\gpio.d)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+F (.\Library\clk.c)(0x670DD444)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\clk.o --omf_browse .\output\clk.crf --depend .\output\clk.d)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+F (.\Library\sys.c)(0x670DD444)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\sys.o --omf_browse .\output\sys.crf --depend .\output\sys.d)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+F (.\Library\uart.c)(0x670DD444)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\uart.o --omf_browse .\output\uart.crf --depend .\output\uart.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+F (.\Library\pwm.c)(0x670DD444)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\pwm.o --omf_browse .\output\pwm.crf --depend .\output\pwm.d)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+F (.\Library\adc.c)(0x670DD444)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\adc.o --omf_browse .\output\adc.crf --depend .\output\adc.d)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+F (.\Library\i2c.c)(0x670DD444)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\i2c.o --omf_browse .\output\i2c.crf --depend .\output\i2c.d)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+F (.\Library\fmc.c)(0x670DD444)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\fmc.o --omf_browse .\output\fmc.crf --depend .\output\fmc.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+F (.\Library\wdt.c)(0x670DD444)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\wdt.o --omf_browse .\output\wdt.crf --depend .\output\wdt.d)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+F (.\Source\PtsPta_ADC.c)(0x6A102BAC)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\ptspta_adc.o --omf_browse .\output\ptspta_adc.crf --depend .\output\ptspta_adc.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
+I (.\Include\PtsPta_Global.h)(0x6A102DA7)
+I (.\Include\PtsPta_TypeDef.h)(0x6A0ED589)
+I (.\Include\PtsPta_Motor.h)(0x670DD444)
+F (.\Source\PtsPta_FMC.c)(0x69C0A34C)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\ptspta_fmc.o --omf_browse .\output\ptspta_fmc.crf --depend .\output\ptspta_fmc.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
+I (.\Include\PtsPta_Global.h)(0x6A102DA7)
+I (.\Include\PtsPta_TypeDef.h)(0x6A0ED589)
+I (.\Include\PtsPta_Motor.h)(0x670DD444)
+F (.\Source\PtsPta_Init.c)(0x6A102E9D)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\ptspta_init.o --omf_browse .\output\ptspta_init.crf --depend .\output\ptspta_init.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
+I (.\Include\PtsPta_TypeDef.h)(0x6A0ED589)
+I (.\Include\PtsPta_Motor.h)(0x670DD444)
+I (.\Include\PtsPta_Global.h)(0x6A102DA7)
+F (.\Source\PtsPta_InputOutput.c)(0x69C0A348)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\ptspta_inputoutput.o --omf_browse .\output\ptspta_inputoutput.crf --depend .\output\ptspta_inputoutput.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
+I (.\Include\PtsPta_TypeDef.h)(0x6A0ED589)
+I (.\Include\PtsPta_Motor.h)(0x670DD444)
+I (.\Include\PtsPta_Global.h)(0x6A102DA7)
+I (.\Include\PtsPta_FMC.h)(0x670DD444)
+I (.\Include\PtsPta_Init.h)(0x670DD444)
+F (.\Source\PtsPta_ISR.c)(0x6A3B348B)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\ptspta_isr.o --omf_browse .\output\ptspta_isr.crf --depend .\output\ptspta_isr.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
+I (.\Include\PtsPta_Global.h)(0x6A102DA7)
+I (.\Include\PtsPta_TypeDef.h)(0x6A0ED589)
+I (.\Include\PtsPta_Motor.h)(0x670DD444)
+I (.\Include\PtsPta_ADC.h)(0x670DD444)
+I (.\Include\PtsPta_InputOutput.h)(0x670DD444)
+I (.\Include\PtsPta_NVRAM.h)(0x670DD444)
+I (.\Include\PtsPta_FMC.h)(0x670DD444)
+I (.\Include\PtsPta_Protection.h)(0x670DD444)
+I (.\Include\PtsPta_Init.h)(0x670DD444)
+I (.\Include\MotorLog.h)(0x6A3B34DB)
+F (.\Source\PtsPta_main.c)(0x6A3B3452)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\ptspta_main.o --omf_browse .\output\ptspta_main.crf --depend .\output\ptspta_main.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
+I (.\Include\PtsPta_Value.h)(0x6A102E2C)
+I (.\Include\PtsPta_TypeDef.h)(0x6A0ED589)
+I (.\Include\PtsPta_Motor.h)(0x670DD444)
+I (.\Include\PtsPta_Global.h)(0x6A102DA7)
+I (.\Include\PtsPta_Init.h)(0x670DD444)
+I (.\Include\PtsPta_InputOutput.h)(0x670DD444)
+I (.\Include\PtsPta_NVRAM.h)(0x670DD444)
+I (.\Include\PtsPta_FMC.h)(0x670DD444)
+I (.\Include\PtsPta_ADC.h)(0x670DD444)
+I (.\Include\pid.h)(0x6A13B22D)
+I (.\Include\MotorLog.h)(0x6A3B34DB)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\math.h)(0x599EDB3E)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+F (.\Source\PtsPta_Motor.c)(0x69C0A342)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\ptspta_motor.o --omf_browse .\output\ptspta_motor.crf --depend .\output\ptspta_motor.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
+I (.\Include\PtsPta_Global.h)(0x6A102DA7)
+I (.\Include\PtsPta_TypeDef.h)(0x6A0ED589)
+I (.\Include\PtsPta_Motor.h)(0x670DD444)
+F (.\Source\PtsPta_NVRAM.c)(0x69C0A33F)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\ptspta_nvram.o --omf_browse .\output\ptspta_nvram.crf --depend .\output\ptspta_nvram.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x599EDB3C)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+I (.\Include\PtsPta_TypeDef.h)(0x6A0ED589)
+I (.\Include\PtsPta_Motor.h)(0x670DD444)
+I (.\Include\PtsPta_Global.h)(0x6A102DA7)
+F (.\Source\PtsPta_Protection.c)(0x69C0A33D)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\ptspta_protection.o --omf_browse .\output\ptspta_protection.crf --depend .\output\ptspta_protection.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
+I (.\Include\PtsPta_TypeDef.h)(0x6A0ED589)
+I (.\Include\PtsPta_Motor.h)(0x670DD444)
+I (.\Include\PtsPta_Global.h)(0x6A102DA7)
+F (.\Source\pid.c)(0x6A13B260)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\pid.o --omf_browse .\output\pid.crf --depend .\output\pid.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
+I (.\Include\PtsPta_TypeDef.h)(0x6A0ED589)
+I (.\Include\PtsPta_Motor.h)(0x670DD444)
+I (.\Include\PtsPta_Global.h)(0x6A102DA7)
+I (.\Include\pid.h)(0x6A13B22D)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x599EDB3E)
+F (.\Source\MotorLog.c)(0x6A3B26D3)(-c --cpu Cortex-M0 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\Include-IC:\Users\Jacob\AppData\Local\Keil_v5\ARM\RV31\INC-D__UVISION_VERSION="543" -DPOLES2_SLOTS6 -DScrewType="_PTA_X90" -DIDByPass="TRUE" -DClutchBrakeWithBuzzer="TRUE"-o .\output\motorlog.o --omf_browse .\output\motorlog.crf --depend .\output\motorlog.d)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
+I (.\Include\M051Series.h)(0x670DD444)
+I (.\Include\core_cm0.h)(0x670DD444)
+I (C:\Users\Jacob\AppData\Local\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
+I (.\Include\core_cmInstr.h)(0x670DD444)
+I (.\Include\core_cmFunc.h)(0x670DD444)
+I (.\Include\system_M051Series.h)(0x670DD444)
+I (.\Include\sys.h)(0x670DD444)
+I (.\Include\clk.h)(0x670DD444)
+I (.\Include\adc.h)(0x670DD444)
+I (.\Include\fmc.h)(0x670DD444)
+I (.\Include\gpio.h)(0x670DD444)
+I (.\Include\i2c.h)(0x670DD444)
+I (.\Include\pwm.h)(0x670DD444)
+I (.\Include\timer.h)(0x670DD444)
+I (.\Include\wdt.h)(0x670DD444)
+I (.\Include\uart.h)(0x670DD444)
+I (.\Include\PtsPta_Global.h)(0x6A102DA7)
+I (.\Include\PtsPta_TypeDef.h)(0x6A0ED589)
+I (.\Include\PtsPta_Motor.h)(0x670DD444)
+I (.\Include\MotorLog.h)(0x6A3B34DB)

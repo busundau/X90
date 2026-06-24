@@ -1,0 +1,34 @@
+[10:03:23] [STAGE] Start build project
+[10:03:23] [BUILD] Start build
+[10:03:29] [BUILD] Return code = 0
+[10:03:29] [BUILD] Build finished
+[10:03:29] [BUILD] Wait 10 seconds for HEX/MAP
+[10:03:39] [STAGE] Locate HEX/MAP files
+[10:03:39] [HEX] C:/Users/Jacob/Music/1_備份完2顆/19-X90/20260624_1002_X90_V100A_STD_release_導入log系統_Jacob_Release\Output\PTA-X90_M051_0f5e.hex
+[10:03:39] [MAP] C:/Users/Jacob/Music/1_備份完2顆/19-X90/20260624_1002_X90_V100A_STD_release_導入log系統_Jacob_Release\Output\PTA-X90_M051_0f5e.map
+[10:03:39] [VERSION] X90 V100A
+[10:03:39] [CHECKSUM] A643
+[10:03:39] [RELEASE] 20260624_1003_X90_V100A_STD_A643_導入log系統.hex
+[10:03:39] [RELEASE] HEX copied to: C:/Users/Jacob/Music/1_備份完2顆/19-X90/20260624_1002_X90_V100A_STD_release_導入log系統_Jacob_Release\Release\2026_06_24\20260624_1003_X90_V100A_STD_A643_導入log系統.hex
+[10:03:39] [PATH] project_folder    = C:/Users/Jacob/Music/1_備份完2顆/19-X90\20260624_1003_X90_V100A_STD_A643_導入log系統
+[10:03:39] [PATH] project_file      = C:/Users/Jacob/Music/1_備份完2顆/19-X90\20260624_1003_X90_V100A_STD_A643_導入log系統\Kilews_PTA-B90.uvproj
+[10:03:39] [PATH] output_dir        = C:/Users/Jacob/Music/1_備份完2顆/19-X90\20260624_1003_X90_V100A_STD_A643_導入log系統\Output
+[10:03:39] [PATH] release_root      = C:/Users/Jacob/Music/1_備份完2顆/19-X90\20260624_1003_X90_V100A_STD_A643_導入log系統\Release
+[10:03:39] [PATH] release_dir       = C:/Users/Jacob/Music/1_備份完2顆/19-X90\20260624_1003_X90_V100A_STD_A643_導入log系統\Release\2026_06_24
+[10:03:39] [PATH] release_note_file = C:/Users/Jacob/Music/1_備份完2顆/19-X90\20260624_1003_X90_V100A_STD_A643_導入log系統\Release\releasenote.txt
+[10:03:39] [PATH] new_hex_path      = C:/Users/Jacob/Music/1_備份完2顆/19-X90\20260624_1003_X90_V100A_STD_A643_導入log系統\Release\2026_06_24\20260624_1003_X90_V100A_STD_A643_導入log系統.hex
+[10:03:39] [MAP] Flash Used = 15812
+[10:03:39] [MAP] SRAM Used  = 1464
+[10:03:39] [MCU] Parse memory from uvprojx
+[10:03:39] [MCU] MCU        = (Generic) M051 Series
+[10:03:39] [MCU] Flash size = 65536
+[10:03:39] [MCU] SRAM size  = 4096
+[10:03:39] [MCU] MCU = (Generic) M051 Series
+[10:03:39] [FLASH] Used 15812/65536 (24.13%) Free 49724
+[10:03:39] [SRAM] Used 1464/4096 (35.74%) Free 2632
+[10:03:39] [RELEASE] Generate simple release info
+[10:03:39] [RELEASE] Simple release info saved : C:/Users/Jacob/Music/1_備份完2顆/19-X90\20260624_1003_X90_V100A_STD_A643_導入log系統\Release\2026_06_24\release_info.txt
+[10:03:39] [RELEASE] Open Editor
+[10:04:09] [RELEASE] Releasenote saved
+[10:04:09] [FLASH] Start
+[10:04:10] [STAGE] Flash process finished
